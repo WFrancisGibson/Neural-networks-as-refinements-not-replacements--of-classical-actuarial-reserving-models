@@ -1,0 +1,197 @@
+default:
+  seed: 2026
+  dataset: !expr Sys.getenv("DATASET", "baseline")
+  run_root: !expr Sys.getenv("RUN_ROOT", ".")
+  paths:
+    raw: !expr Sys.getenv("RAW_DIR", "data/raw")
+    interim: data/interim
+    processed: data/processed
+    models: models
+    tables: output/tables
+    figures: output/figures
+    logs: output/logs
+  datasets:
+    baseline:
+      dir: baseline
+      n_dev: 20
+      scale: 1000000
+      time_unit: 1
+      delays: environment 1
+      superimposed_inflation: none
+      superimposed_inflation_rate: 0.0
+      notidel_mean_q: 0.49305517
+      rolling_origin:
+        test_periods: [5, 2]
+        vali_periods: 2
+        exclude: 2
+    superimposed_inflation:
+      dir: superimposed-inflation
+      n_dev: 20
+      scale: 1000000
+      time_unit: 1
+      delays: environment 1
+      superimposed_inflation: calendar
+      superimposed_inflation_rate: 0.15
+      notidel_mean_q: 0.49305517
+      rolling_origin: {test_periods: [5, 2], vali_periods: 2, exclude: 2}
+    longer_reporting_delay:
+      dir: longer-reporting-delay
+      n_dev: 20
+      scale: 1000000
+      time_unit: 1
+      delays: environment 1
+      superimposed_inflation: none
+      superimposed_inflation_rate: 0.0
+      notidel_mean_q: 8
+      rolling_origin: {test_periods: [5, 2], vali_periods: 2, exclude: 2}
+  ccodp:
+    phi: deviance
+    nsim: 1000
+  bccnn:
+    model:
+      hidden: [20, 15, 10]
+      activation: tanh
+      dropout: 0.1
+      trainable_embeddings: false
+    training:
+      optimizer: rmsprop
+      learning_rate: 0.001
+      momentum: 0.9
+      batch_size: ~
+      max_epochs: 1000
+      epochs: ~
+      validation: !expr Sys.getenv("VALIDATION", "rolling_origin")
+      final_fit: !expr Sys.getenv("FINAL_FIT", "refit")
+    bootstrap:
+      nsim: 1000
+      chunks: 20
+    grid:
+      hidden: [[20], [20, 15], [20, 15, 10], [40, 30, 20]]
+      activation: [tanh, relu]
+      dropout: [0.0, 0.1, 0.2]
+      optimizers: [rmsprop, adam, sgd_momentum]
+      learning_rate:
+        rmsprop: 0.001
+        adam: 0.001
+        sgd_momentum: 0.001
+      momentum: 0.9
+      batch_size: [0, 64]
+      seeds: 20
+      nagging: [10, 20]
+    stopping:
+      rules: [fixed, moving_average, patience]
+      max_epochs: 3000
+      window: 100
+      patience: 300
+      round: 100
+    tuning:
+      method: successive
+      seeds: [2026, 2027, 2028]
+      order: [dropout, hidden, activation, learning_rate]
+      candidates:
+        dropout: [0.0, 0.1, 0.2]
+        hidden: [[20], [20, 15], [20, 15, 10], [40, 30, 20], [20, 20, 20, 20]]
+        activation: [tanh, sigmoid, relu]
+        learning_rate: [0.0005, 0.001, 0.002]
+  dfnn:
+    model:
+      q: 20
+      activation: tanh
+    training:
+      epochs: 100
+      batch_size: 10000
+      validation_split: 0.1
+      learning_rate: 0.001
+    early_stopping:
+      max_epochs: 500
+      patience: 20
+    random_initialisation:
+      hidden: [[20], [20, 20, 15], [20, 15, 10]]
+      optimizers: [sgd, sgd_momentum, sgd_nesterov, adagrad, adadelta, rmsprop, adam,
+                   adamw, adamax, nadam]
+      learning_rate:
+        sgd: 0.001
+        sgd_momentum: 0.001
+        sgd_nesterov: 0.001
+        adagrad: 0.01
+        adadelta: 1.0
+        rmsprop: 0.001
+        adam: 0.001
+        adamw: 0.001
+        adamax: 0.001
+        nadam: 0.001
+      momentum: 0.9
+      variants: [variant_1, variant_2]
+      seeds: 20
+      nagging: 10
+    cl_initialisation:
+      variants: [variant_3, variant_4]
+    coding:
+      age: dummy_coding
+      age_midpoints:
+        "0-15": 7.5
+        "15-30": 22.5
+        "30-50": 40
+        "50-65": 57.5
+        "over 65": 75
+      tag: dfnn_dummy_coding
+      out_dir: dummy-coding
+
+numeric_coding:
+  dfnn:
+    coding:
+      age: numeric_coding
+      tag: dfnn_numeric_coding
+      out_dir: numeric-coding
+
+quick:
+  paths:
+    processed: data/processed/quick
+    models: models/quick
+    tables: output/quick/tables
+    figures: output/quick/figures
+    logs: output/quick/logs
+  ccodp:
+    nsim: 50
+  bccnn:
+    training:
+      max_epochs: 100
+    bootstrap:
+      nsim: 8
+      chunks: 2
+    grid:
+      hidden: [20]
+      activation: [tanh]
+      dropout: [0.1]
+      optimizers: [rmsprop]
+      seeds: 4
+      nagging: [2, 4]
+    stopping:
+      max_epochs: 300
+      window: 10
+      patience: 30
+      round: 10
+    tuning:
+      seeds: [2026]
+      order: [dropout]
+      candidates:
+        dropout: [0.0, 0.1]
+  dfnn:
+    training:
+      epochs: 5
+    early_stopping:
+      max_epochs: 10
+      patience: 2
+    random_initialisation:
+      hidden: [20]
+      optimizers: [rmsprop, sgd]
+      seeds: 2
+      nagging: 2
+
+quick_numeric_coding:
+  inherits: quick
+  dfnn:
+    coding:
+      age: numeric_coding
+      tag: dfnn_numeric_coding
+      out_dir: numeric-coding
