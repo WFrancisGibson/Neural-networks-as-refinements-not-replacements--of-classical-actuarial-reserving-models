@@ -1,0 +1,19 @@
+fingerprint_rows <- function(table, key, value, type = "value") {
+  data.frame(table = table,
+             key = as.character(key),
+             type = type,
+             value = if (is.numeric(value)) sprintf("%.15g", value) else value)
+}
+
+fingerprint_diff <- function(new, old, tolerance = 1e-9) {
+  both <- merge(new[new$type != "info", ],
+                old[old$type != "info", ],
+                by = c("table", "key", "type"),
+                all = TRUE,
+                suffixes = c("_new", "_old"),
+                sort = FALSE)
+  x <- as.numeric(both$value_new)
+  y <- as.numeric(both$value_old)
+  limit <- ifelse(both$type == "count", 0, tolerance * pmax(abs(y), 1))
+  both[which(is.na(x) | is.na(y) | abs(x - y) > limit), ]
+}
