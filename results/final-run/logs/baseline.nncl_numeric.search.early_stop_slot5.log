@@ -1,0 +1,105 @@
+==== 2026-10-14 17:49:05 start baseline.nncl_numeric.search.early_stop slot 5
+==== early_stop: successive search
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791992958.650318   15336 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791992989.809508   15336 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+WARNING:tensorflow:5 out of the last 7 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x000002173DD23BA0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 8 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x000002173DD23BA0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+19:09 dropout=0, hidden=20, activation=tanh, learning_rate=0.001, patience=20: score 6.99302 (baseline 6.74986), 4824 s
+20:06 dropout=0.1, hidden=20, activation=tanh, learning_rate=0.001, patience=20: score 7.87859 (baseline 6.74986), 3423 s
+21:01 dropout=0.2, hidden=20, activation=tanh, learning_rate=0.001, patience=20: score 14.0093 (baseline 6.74986), 3310 s
+22:17 dropout=0, hidden=20-15-10, activation=tanh, learning_rate=0.001, patience=20: score 6.93131 (baseline 6.74986), 4550 s
+23:31 dropout=0, hidden=20-20-15, activation=tanh, learning_rate=0.001, patience=20: score 7.90256 (baseline 6.74986), 4445 s
+23:58 dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=0.001, patience=20: score 6.73999 (baseline 6.74986), 1631 s
+00:53 dropout=0, hidden=20-15-10, activation=relu, learning_rate=0.001, patience=20: score 6.99679 (baseline 6.74986), 3261 s
+01:45 dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=5e-04, patience=20: score 6.73657 (baseline 6.74986), 3116 s
+02:17 dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=0.002, patience=20: score 6.73698 (baseline 6.74986), 1944 s
+03:10 dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=5e-04, patience=10: score 6.73799 (baseline 6.74986), 3183 s
+04:26 dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=5e-04, patience=50: score 6.72967 (baseline 6.74986), 4548 s
+   dropout   hidden activation learning_rate patience
+1        0 20-15-10    sigmoid         5e-04       50
+2        0 20-15-10    sigmoid         5e-04       20
+3        0 20-15-10    sigmoid         0.002       20
+4        0 20-15-10    sigmoid         5e-04       10
+5        0 20-15-10    sigmoid         0.001       20
+6        0 20-15-10       tanh         0.001       20
+7        0       20       tanh         0.001       20
+8        0 20-15-10       relu         0.001       20
+9      0.1       20       tanh         0.001       20
+10       0 20-20-15       tanh         0.001       20
+11     0.2       20       tanh         0.001       20
+                                                                              label
+1  dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=5e-04, patience=50
+2  dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=5e-04, patience=20
+3  dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=0.002, patience=20
+4  dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=5e-04, patience=10
+5  dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=0.001, patience=20
+6     dropout=0, hidden=20-15-10, activation=tanh, learning_rate=0.001, patience=20
+7           dropout=0, hidden=20, activation=tanh, learning_rate=0.001, patience=20
+8     dropout=0, hidden=20-15-10, activation=relu, learning_rate=0.001, patience=20
+9         dropout=0.1, hidden=20, activation=tanh, learning_rate=0.001, patience=20
+10    dropout=0, hidden=20-20-15, activation=tanh, learning_rate=0.001, patience=20
+11        dropout=0.2, hidden=20, activation=tanh, learning_rate=0.001, patience=20
+       score    score_sd n_seeds score_baseline ratio_to_baseline mean_steps_15
+1   6.729667 0.007285158       3       6.749863         0.9970080     179.66667
+2   6.736571 0.003587614       3       6.749863         0.9980308     156.97619
+3   6.736983 0.030674177       3       6.749863         0.9980919      65.52381
+4   6.737985 0.005521161       3       6.749863         0.9982404     156.40476
+5   6.739992 0.002046451       3       6.749863         0.9985376      59.73810
+6   6.931313 0.164137705       3       6.749863         1.0268821     344.09524
+7   6.993019 0.097786611       3       6.749863         1.0360238     390.97619
+8   6.996788 0.124388617       3       6.749863         1.0365823     179.09524
+9   7.878590 1.267012051       3       6.749863         1.1672223     254.50000
+10  7.902563 1.865934593       3       6.749863         1.1707739     331.76190
+11 14.009332 9.826632843       3       6.749863         2.0754988     235.04762
+   mean_steps_18
+1      323.70588
+2      196.49020
+3       73.27451
+4      189.70588
+5       68.17647
+6      357.76471
+7      406.74510
+8      216.33333
+9      267.31373
+10     334.21569
+11     255.52941
+  step         tuned
+1    0         start
+2    1       dropout
+3    2        hidden
+4    3    activation
+5    4 learning_rate
+6    5      patience
+                                                                             label
+1          dropout=0, hidden=20, activation=tanh, learning_rate=0.001, patience=20
+2          dropout=0, hidden=20, activation=tanh, learning_rate=0.001, patience=20
+3    dropout=0, hidden=20-15-10, activation=tanh, learning_rate=0.001, patience=20
+4 dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=0.001, patience=20
+5 dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=5e-04, patience=20
+6 dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=5e-04, patience=50
+     score
+1 6.993019
+2 6.993019
+3 6.931313
+4 6.739992
+5 6.736571
+6 6.729667
+early_stop chosen: dropout=0, hidden=20-15-10, activation=sigmoid, learning_rate=5e-04, patience=50
+               model  reserves true_reserves       bias   bias_pct   units
+1          seed 2026  9526.599      9626.776  -100.1769  -1.040607 1000000
+2          seed 2027  7857.357      9626.776 -1769.4192 -18.380184 1000000
+3          seed 2028  8486.708      9626.776 -1140.0674 -11.842671 1000000
+4          seed 2029  5854.428      9626.776 -3772.3475 -39.185990 1000000
+5          seed 2030  9852.937      9626.776   226.1608   2.349290 1000000
+6          seed 2031 13647.905      9626.776  4021.1293  41.770259 1000000
+7          seed 2032 10627.666      9626.776  1000.8900  10.396938 1000000
+8          seed 2033  9926.715      9626.776   299.9389   3.115673 1000000
+9          seed 2034 10498.446      9626.776   871.6703   9.054644 1000000
+10         seed 2035  9136.825      9626.776  -489.9508  -5.089459 1000000
+11 nagging predictor  9379.677      9626.776  -247.0991  -2.566790 1000000
+12 Mack chain ladder  9479.361      9626.776  -147.4154  -1.531306 1000000

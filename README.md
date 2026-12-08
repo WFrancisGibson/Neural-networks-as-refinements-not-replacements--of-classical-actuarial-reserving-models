@@ -3,25 +3,6 @@
 William Francis Gibson, MCom Actuarial Science, Stellenbosch University;
 supervisor Rob Clover.
  
-This folder holds the R code behind Draft 7 of the thesis, and only that
-code: the simulation of the three SynthETIC datasets, the distribution-free
-chain ladder, the cross-classified over-dispersed Poisson (ccODP) model, the
-blended cross-classified neural network (bCCNN), the feature-dependent
-development factor neural network (DFNN), the computational costs, and the
-scripts that draw the figures of Draft 7. Every name in the code follows the
-terms of Draft 7. The fits themselves (some 3 700 hours of single-session
-run time) are in a results folder beside this one,
-`Masters-Research-R-draft7-results`, from which every table and figure of
-Draft 7 can be drawn again without fitting a neural network.
- 
-Contents: [Abstract](#abstract), [Chapter 1 Introduction](#1-introduction),
-[Main aims of the research](#main-aims-of-the-research),
-[Map from Draft 7 to the code](#map-from-draft-7-to-the-code),
-[Layout](#layout), [Setup](#setup), [Run order](#run-order),
-[Reproducing the Draft 7 figures and tables from the saved results](#reproducing-the-draft-7-figures-and-tables-from-the-saved-results),
-[Tests and lint](#tests-and-lint)
- 
-The abstract and Chapter 1 below are copied verbatim from Draft 7.
  
 ## Abstract
  

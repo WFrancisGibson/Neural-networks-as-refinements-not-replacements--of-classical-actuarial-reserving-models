@@ -1,0 +1,436 @@
+==== 2026-10-20 15:46:49 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792504017.417407   13508 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792504022.235101   13508 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+15:58 grid_20_tanh_d0_rmsprop_bfull_s2035: 707 s, steps minimum 2, fixed 0, moving_average 51, patience 2
+16:13 grid_20_tanh_d0_rmsprop_bfull_s2043: 879 s, steps minimum 23, fixed 0, moving_average 59, patience 23
+16:27 grid_20_tanh_d0_rmsprop_b64_s2038: 846 s, steps minimum 1, fixed 0, moving_average 50, patience 1
+16:41 grid_20_tanh_d0_adam_bfull_s2030: 858 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+16:55 grid_20_tanh_d0_adam_bfull_s2041: 835 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+17:09 grid_20_tanh_d0_adam_b64_s2033: 810 s, steps minimum 3, fixed 0, moving_average 58, patience 3
+17:25 grid_20_tanh_d0_adam_b64_s2043: 984 s, steps minimum 1, fixed 0, moving_average 59, patience 1
+17:41 grid_20_tanh_d0_sgd_momentum_bfull_s2035: 954 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+17:54 grid_20_tanh_d0_sgd_momentum_b64_s2027: 789 s, steps minimum 7, fixed 0, moving_average 51, patience 7
+18:05 grid_20_tanh_d0_sgd_momentum_b64_s2038: 666 s, steps minimum 2, fixed 0, moving_average 51, patience 2
+18:18 grid_20_tanh_d0.1_rmsprop_bfull_s2028: 778 s, steps minimum 4, fixed 0, moving_average 2280, patience 4
+18:29 grid_20_tanh_d0.1_rmsprop_bfull_s2039: 626 s, steps minimum 3, fixed 0, moving_average 239, patience 3
+18:45 grid_20_tanh_d0.1_rmsprop_b64_s2028: 1004 s, steps minimum 1, fixed 0, moving_average 2653, patience 1
+19:01 grid_20_tanh_d0.1_rmsprop_b64_s2043: 951 s, steps minimum 1, fixed 0, moving_average 2398, patience 1
+19:15 grid_20_tanh_d0.1_adam_bfull_s2035: 812 s, steps minimum 107, fixed 0, moving_average 969, patience 107
+19:30 grid_20_tanh_d0.1_adam_b64_s2027: 933 s, steps minimum 318, fixed 0, moving_average 275, patience 318
+19:46 grid_20_tanh_d0.1_adam_b64_s2041: 920 s, steps minimum 3, fixed 0, moving_average 1032, patience 3
+20:00 grid_20_tanh_d0.1_sgd_momentum_bfull_s2032: 868 s, steps minimum 861, fixed 0, moving_average 1909, patience 165
+20:13 grid_20_tanh_d0.1_sgd_momentum_bfull_s2043: 779 s, steps minimum 399, fixed 0, moving_average 1340, patience 399
+20:28 grid_20_tanh_d0.1_sgd_momentum_b64_s2033: 887 s, steps minimum 422, fixed 0, moving_average 377, patience 422
+==== 2026-10-20 20:28:27 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792520929.577573   17716 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792520964.063841   17716 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+20:44 grid_20_tanh_d0.1_sgd_momentum_b64_s2044: 970 s, steps minimum 688, fixed 0, moving_average 2728, patience 99
+20:56 grid_20_tanh_d0.2_rmsprop_bfull_s2039: 705 s, steps minimum 198, fixed 0, moving_average 225, patience 198
+21:11 grid_20_tanh_d0.2_rmsprop_b64_s2028: 895 s, steps minimum 1, fixed 0, moving_average 2257, patience 1
+21:25 grid_20_tanh_d0.2_rmsprop_b64_s2043: 852 s, steps minimum 1, fixed 0, moving_average 2612, patience 1
+21:38 grid_20_tanh_d0.2_adam_bfull_s2035: 795 s, steps minimum 616, fixed 0, moving_average 849, patience 110
+21:55 grid_20_tanh_d0.2_adam_b64_s2027: 988 s, steps minimum 760, fixed 0, moving_average 788, patience 249
+22:09 grid_20_tanh_d0.2_adam_b64_s2041: 856 s, steps minimum 761, fixed 0, moving_average 424, patience 3
+22:24 grid_20_tanh_d0.2_sgd_momentum_bfull_s2032: 863 s, steps minimum 890, fixed 0, moving_average 861, patience 105
+22:38 grid_20_tanh_d0.2_sgd_momentum_bfull_s2043: 846 s, steps minimum 399, fixed 0, moving_average 216, patience 399
+22:51 grid_20_tanh_d0.2_sgd_momentum_b64_s2036: 780 s, steps minimum 328, fixed 0, moving_average 317, patience 328
+23:08 grid_20_tanh_d0.2_sgd_momentum_b64_s2045: 1023 s, steps minimum 339, fixed 0, moving_average 116, patience 339
+23:20 grid_20_relu_d0_rmsprop_bfull_s2042: 721 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+23:30 grid_20_relu_d0_rmsprop_b64_s2033: 636 s, steps minimum 5, fixed 0, moving_average 49, patience 5
+23:44 grid_20_relu_d0_rmsprop_b64_s2044: 798 s, steps minimum 5, fixed 0, moving_average 49, patience 5
+23:53 grid_20_relu_d0_adam_bfull_s2035: 566 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+00:03 grid_20_relu_d0_adam_bfull_s2045: 612 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+00:17 grid_20_relu_d0_adam_b64_s2036: 822 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+00:33 grid_20_relu_d0_sgd_momentum_bfull_s2028: 967 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+00:49 grid_20_relu_d0_sgd_momentum_bfull_s2041: 963 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+01:00 grid_20_relu_d0_sgd_momentum_b64_s2033: 626 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+==== 2026-10-21 01:00:11 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792537234.398267    8220 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792537280.009290    8220 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+01:15 grid_20_relu_d0_sgd_momentum_b64_s2044: 920 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+01:31 grid_20_relu_d0.1_rmsprop_bfull_s2036: 922 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+01:49 grid_20_relu_d0.1_rmsprop_b64_s2029: 1098 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+02:06 grid_20_relu_d0.1_rmsprop_b64_s2043: 1033 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+02:21 grid_20_relu_d0.1_adam_bfull_s2038: 913 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+02:32 grid_20_relu_d0.1_adam_b64_s2033: 627 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+02:44 grid_20_relu_d0.1_adam_b64_s2040: 759 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+02:59 grid_20_relu_d0.1_sgd_momentum_bfull_s2030: 864 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+03:10 grid_20_relu_d0.1_sgd_momentum_bfull_s2042: 669 s, steps minimum 4, fixed 0, moving_average 49, patience 4
+03:25 grid_20_relu_d0.1_sgd_momentum_b64_s2032: 890 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+03:39 grid_20_relu_d0.1_sgd_momentum_b64_s2045: 833 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+03:52 grid_20_relu_d0.2_rmsprop_bfull_s2036: 770 s, steps minimum 1, fixed 0, moving_average 319, patience 1
+04:04 grid_20_relu_d0.2_rmsprop_b64_s2027: 722 s, steps minimum 6, fixed 0, moving_average 49, patience 6
+04:17 grid_20_relu_d0.2_rmsprop_b64_s2036: 794 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+04:32 grid_20_relu_d0.2_adam_bfull_s2028: 935 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+04:50 grid_20_relu_d0.2_adam_bfull_s2038: 1048 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+05:03 grid_20_relu_d0.2_adam_b64_s2033: 779 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+05:22 grid_20_relu_d0.2_adam_b64_s2043: 1148 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+05:35 grid_20_relu_d0.2_sgd_momentum_bfull_s2039: 798 s, steps minimum 4, fixed 0, moving_average 49, patience 4
+05:47 grid_20_relu_d0.2_sgd_momentum_b64_s2030: 677 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+==== 2026-10-21 05:47:12 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792554440.557452   17572 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792554445.447351   17572 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+06:01 grid_20_relu_d0.2_sgd_momentum_b64_s2039: 855 s, steps minimum 169, fixed 0, moving_average 189, patience 169
+06:11 grid_20-15_tanh_d0_rmsprop_bfull_s2031: 582 s, steps minimum 2, fixed 0, moving_average 51, patience 2
+06:23 grid_20-15_tanh_d0_rmsprop_bfull_s2040: 749 s, steps minimum 2, fixed 0, moving_average 50, patience 2
+06:42 grid_20-15_tanh_d0_rmsprop_b64_s2032: 1095 s, steps minimum 0, fixed 0, moving_average 2691, patience 0
+06:53 grid_20-15_tanh_d0_adam_bfull_s2027: 708 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+07:05 grid_20-15_tanh_d0_adam_bfull_s2037: 699 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+07:19 grid_20-15_tanh_d0_adam_b64_s2029: 870 s, steps minimum 7, fixed 0, moving_average 53, patience 7
+07:38 grid_20-15_tanh_d0_adam_b64_s2039: 1083 s, steps minimum 1, fixed 0, moving_average 58, patience 1
+07:54 grid_20-15_tanh_d0_sgd_momentum_bfull_s2033: 962 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+08:07 grid_20-15_tanh_d0_sgd_momentum_bfull_s2044: 791 s, steps minimum 6, fixed 0, moving_average 49, patience 6
+08:21 grid_20-15_tanh_d0_sgd_momentum_b64_s2036: 854 s, steps minimum 4, fixed 0, moving_average 49, patience 4
+08:32 grid_20-15_tanh_d0.1_rmsprop_bfull_s2030: 684 s, steps minimum 34, fixed 0, moving_average 959, patience 34
+08:49 grid_20-15_tanh_d0.1_rmsprop_bfull_s2040: 1011 s, steps minimum 710, fixed 0, moving_average 2814, patience 42
+09:02 grid_20-15_tanh_d0.1_rmsprop_b64_s2035: 775 s, steps minimum 270, fixed 0, moving_average 293, patience 270
+09:19 grid_20-15_tanh_d0.1_rmsprop_b64_s2045: 1016 s, steps minimum 90, fixed 0, moving_average 52, patience 90
+09:33 grid_20-15_tanh_d0.1_adam_bfull_s2038: 855 s, steps minimum 38, fixed 0, moving_average 2868, patience 38
+09:50 grid_20-15_tanh_d0.1_adam_b64_s2032: 989 s, steps minimum 1, fixed 0, moving_average 1145, patience 1
+10:03 grid_20-15_tanh_d0.1_adam_b64_s2044: 768 s, steps minimum 26, fixed 0, moving_average 62, patience 26
+10:19 grid_20-15_tanh_d0.1_sgd_momentum_bfull_s2034: 954 s, steps minimum 997, fixed 0, moving_average 1157, patience 534
+10:35 grid_20-15_tanh_d0.1_sgd_momentum_b64_s2026: 988 s, steps minimum 47, fixed 0, moving_average 1508, patience 47
+==== 2026-10-21 10:35:32 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792571755.239669   12100 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792571800.027758   12100 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+10:50 grid_20-15_tanh_d0.1_sgd_momentum_b64_s2038: 863 s, steps minimum 317, fixed 0, moving_average 1393, patience 317
+11:04 grid_20-15_tanh_d0.2_rmsprop_bfull_s2030: 845 s, steps minimum 185, fixed 0, moving_average 1827, patience 185
+==== 2026-11-12 10:56:25 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794473829.028348    9040 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794473939.107639    9040 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+11:11 grid_20-15_tanh_d0.2_rmsprop_bfull_s2036: 917 s, steps minimum 1, fixed 0, moving_average 685, patience 1
+11:29 grid_20-15_tanh_d0.2_rmsprop_b64_s2028: 1044 s, steps minimum 1, fixed 0, moving_average 429, patience 1
+11:44 grid_20-15_tanh_d0.2_rmsprop_b64_s2043: 897 s, steps minimum 1, fixed 0, moving_average 651, patience 1
+11:56 grid_20-15_tanh_d0.2_adam_bfull_s2037: 728 s, steps minimum 46, fixed 0, moving_average 49, patience 46
+12:14 grid_20-15_tanh_d0.2_adam_b64_s2028: 1057 s, steps minimum 1, fixed 0, moving_average 1594, patience 1
+12:30 grid_20-15_tanh_d0.2_adam_b64_s2044: 959 s, steps minimum 265, fixed 0, moving_average 714, patience 265
+12:44 grid_20-15_tanh_d0.2_sgd_momentum_bfull_s2034: 844 s, steps minimum 565, fixed 0, moving_average 60, patience 87
+12:57 grid_20-15_tanh_d0.2_sgd_momentum_bfull_s2045: 833 s, steps minimum 317, fixed 0, moving_average 256, patience 317
+13:12 grid_20-15_tanh_d0.2_sgd_momentum_b64_s2037: 873 s, steps minimum 350, fixed 0, moving_average 443, patience 350
+13:22 grid_20-15_relu_d0_rmsprop_bfull_s2027: 583 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+13:35 grid_20-15_relu_d0_rmsprop_bfull_s2034: 765 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+13:52 grid_20-15_relu_d0_rmsprop_b64_s2026: 1052 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+14:07 grid_20-15_relu_d0_rmsprop_b64_s2043: 876 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+14:18 grid_20-15_relu_d0_adam_bfull_s2036: 685 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+14:31 grid_20-15_relu_d0_adam_b64_s2028: 756 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+14:45 grid_20-15_relu_d0_adam_b64_s2039: 870 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+15:00 grid_20-15_relu_d0_sgd_momentum_bfull_s2033: 881 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+15:17 grid_20-15_relu_d0_sgd_momentum_bfull_s2043: 1021 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+15:32 grid_20-15_relu_d0_sgd_momentum_b64_s2037: 933 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+15:49 grid_20-15_relu_d0.1_rmsprop_bfull_s2030: 986 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+==== 2026-11-12 15:49:27 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794491375.364712    8744 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794491379.614983    8744 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+16:01 grid_20-15_relu_d0.1_rmsprop_bfull_s2042: 735 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+16:18 grid_20-15_relu_d0.1_rmsprop_b64_s2030: 984 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+16:29 grid_20-15_relu_d0.1_rmsprop_b64_s2044: 678 s, steps minimum 8, fixed 0, moving_average 49, patience 8
+16:46 grid_20-15_relu_d0.1_adam_bfull_s2034: 995 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+17:04 grid_20-15_relu_d0.1_adam_b64_s2028: 1084 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+17:19 grid_20-15_relu_d0.1_adam_b64_s2040: 892 s, steps minimum 9, fixed 0, moving_average 49, patience 9
+17:33 grid_20-15_relu_d0.1_sgd_momentum_bfull_s2032: 896 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+17:45 grid_20-15_relu_d0.1_sgd_momentum_bfull_s2045: 704 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+18:00 grid_20-15_relu_d0.1_sgd_momentum_b64_s2036: 914 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+18:15 grid_20-15_relu_d0.2_rmsprop_bfull_s2028: 873 s, steps minimum 36, fixed 0, moving_average 53, patience 36
+18:33 grid_20-15_relu_d0.2_rmsprop_bfull_s2038: 1100 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+18:51 grid_20-15_relu_d0.2_rmsprop_b64_s2030: 1062 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+19:11 grid_20-15_relu_d0.2_rmsprop_b64_s2044: 1209 s, steps minimum 8, fixed 0, moving_average 49, patience 8
+19:26 grid_20-15_relu_d0.2_adam_bfull_s2037: 893 s, steps minimum 5, fixed 0, moving_average 49, patience 5
+19:43 grid_20-15_relu_d0.2_adam_b64_s2030: 998 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+19:57 grid_20-15_relu_d0.2_adam_b64_s2043: 882 s, steps minimum 6, fixed 0, moving_average 49, patience 6
+20:11 grid_20-15_relu_d0.2_sgd_momentum_bfull_s2034: 799 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+20:26 grid_20-15_relu_d0.2_sgd_momentum_b64_s2026: 943 s, steps minimum 37, fixed 0, moving_average 251, patience 37
+20:42 grid_20-15_relu_d0.2_sgd_momentum_b64_s2039: 944 s, steps minimum 174, fixed 0, moving_average 124, patience 174
+20:56 grid_20-15-10_tanh_d0_rmsprop_bfull_s2031: 812 s, steps minimum 22, fixed 0, moving_average 51, patience 22
+==== 2026-11-12 20:56:18 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794509786.853701   16572 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794509791.489339   16572 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+21:10 grid_20-15-10_tanh_d0_rmsprop_bfull_s2043: 873 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+21:29 grid_20-15-10_tanh_d0_rmsprop_b64_s2036: 1084 s, steps minimum 2, fixed 0, moving_average 50, patience 2
+21:40 grid_20-15-10_tanh_d0_adam_bfull_s2029: 662 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+21:51 grid_20-15-10_tanh_d0_adam_bfull_s2040: 708 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+22:07 grid_20-15-10_tanh_d0_adam_b64_s2032: 965 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+22:23 grid_20-15-10_tanh_d0_adam_b64_s2044: 953 s, steps minimum 7, fixed 0, moving_average 53, patience 7
+22:40 grid_20-15-10_tanh_d0_sgd_momentum_bfull_s2036: 1013 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+22:56 grid_20-15-10_tanh_d0_sgd_momentum_b64_s2029: 920 s, steps minimum 3, fixed 0, moving_average 51, patience 3
+23:17 grid_20-15-10_tanh_d0_sgd_momentum_b64_s2041: 1312 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+23:29 grid_20-15-10_tanh_d0.1_rmsprop_bfull_s2039: 676 s, steps minimum 178, fixed 0, moving_average 183, patience 178
+23:47 grid_20-15-10_tanh_d0.1_rmsprop_b64_s2029: 1106 s, steps minimum 107, fixed 0, moving_average 77, patience 107
+00:06 grid_20-15-10_tanh_d0.1_rmsprop_b64_s2042: 1105 s, steps minimum 11, fixed 0, moving_average 54, patience 11
+00:18 grid_20-15-10_tanh_d0.1_adam_bfull_s2036: 757 s, steps minimum 234, fixed 0, moving_average 259, patience 234
+00:37 grid_20-15-10_tanh_d0.1_adam_b64_s2026: 1145 s, steps minimum 400, fixed 0, moving_average 467, patience 48
+00:55 grid_20-15-10_tanh_d0.1_adam_b64_s2041: 1065 s, steps minimum 5, fixed 0, moving_average 383, patience 5
+01:10 grid_20-15-10_tanh_d0.1_sgd_momentum_bfull_s2033: 921 s, steps minimum 255, fixed 0, moving_average 329, patience 255
+01:26 grid_20-15-10_tanh_d0.1_sgd_momentum_bfull_s2044: 954 s, steps minimum 663, fixed 0, moving_average 430, patience 663
+01:44 grid_20-15-10_tanh_d0.1_sgd_momentum_b64_s2035: 1089 s, steps minimum 196, fixed 0, moving_average 2483, patience 196
+01:58 grid_20-15-10_tanh_d0.2_rmsprop_bfull_s2032: 812 s, steps minimum 3, fixed 0, moving_average 256, patience 3
+02:12 grid_20-15-10_tanh_d0.2_rmsprop_bfull_s2044: 836 s, steps minimum 2, fixed 0, moving_average 453, patience 2
+==== 2026-11-13 02:12:29 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794528757.652033    6880 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794528762.384950    6880 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+02:27 grid_20-15-10_tanh_d0.2_rmsprop_b64_s2036: 899 s, steps minimum 1, fixed 0, moving_average 234, patience 1
+02:42 grid_20-15-10_tanh_d0.2_rmsprop_b64_s2045: 877 s, steps minimum 117, fixed 0, moving_average 76, patience 117
+02:54 grid_20-15-10_tanh_d0.2_adam_bfull_s2038: 729 s, steps minimum 61, fixed 0, moving_average 56, patience 61
+03:06 grid_20-15-10_tanh_d0.2_adam_bfull_s2045: 756 s, steps minimum 4, fixed 0, moving_average 969, patience 4
+03:22 grid_20-15-10_tanh_d0.2_adam_b64_s2037: 941 s, steps minimum 260, fixed 0, moving_average 829, patience 260
+03:37 grid_20-15-10_tanh_d0.2_sgd_momentum_bfull_s2027: 895 s, steps minimum 924, fixed 0, moving_average 1219, patience 70
+03:54 grid_20-15-10_tanh_d0.2_sgd_momentum_bfull_s2040: 1010 s, steps minimum 761, fixed 0, moving_average 2737, patience 132
+04:12 grid_20-15-10_tanh_d0.2_sgd_momentum_b64_s2032: 1078 s, steps minimum 66, fixed 0, moving_average 1154, patience 66
+04:28 grid_20-15-10_tanh_d0.2_sgd_momentum_b64_s2045: 996 s, steps minimum 132, fixed 0, moving_average 336, patience 132
+04:42 grid_20-15-10_relu_d0_rmsprop_bfull_s2042: 810 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+04:56 grid_20-15-10_relu_d0_rmsprop_b64_s2033: 866 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+05:09 grid_20-15-10_relu_d0_adam_bfull_s2026: 737 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+05:19 grid_20-15-10_relu_d0_adam_bfull_s2038: 643 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+05:34 grid_20-15-10_relu_d0_adam_b64_s2029: 877 s, steps minimum 8, fixed 0, moving_average 49, patience 8
+05:47 grid_20-15-10_relu_d0_adam_b64_s2042: 757 s, steps minimum 13, fixed 0, moving_average 49, patience 13
+06:02 grid_20-15-10_relu_d0_sgd_momentum_bfull_s2034: 920 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+06:17 grid_20-15-10_relu_d0_sgd_momentum_b64_s2026: 884 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+06:30 grid_20-15-10_relu_d0_sgd_momentum_b64_s2033: 810 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+06:44 grid_20-15-10_relu_d0_sgd_momentum_b64_s2045: 851 s, steps minimum 4, fixed 0, moving_average 49, patience 4
+06:58 grid_20-15-10_relu_d0.1_rmsprop_bfull_s2035: 829 s, steps minimum 5, fixed 0, moving_average 49, patience 5
+==== 2026-11-13 06:58:44 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794545932.479539   16744 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794545937.368034   16744 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+07:12 grid_20-15-10_relu_d0.1_rmsprop_b64_s2027: 796 s, steps minimum 8, fixed 0, moving_average 49, patience 8
+07:28 grid_20-15-10_relu_d0.1_rmsprop_b64_s2038: 985 s, steps minimum 28, fixed 0, moving_average 49, patience 28
+07:42 grid_20-15-10_relu_d0.1_adam_bfull_s2029: 861 s, steps minimum 28, fixed 0, moving_average 49, patience 28
+08:02 grid_20-15-10_relu_d0.1_adam_bfull_s2040: 1156 s, steps minimum 12, fixed 0, moving_average 49, patience 12
+08:18 grid_20-15-10_relu_d0.1_adam_b64_s2034: 978 s, steps minimum 27, fixed 0, moving_average 49, patience 27
+08:33 grid_20-15-10_relu_d0.1_adam_b64_s2044: 917 s, steps minimum 10, fixed 0, moving_average 49, patience 10
+08:48 grid_20-15-10_relu_d0.1_sgd_momentum_bfull_s2037: 888 s, steps minimum 67, fixed 0, moving_average 49, patience 67
+09:03 grid_20-15-10_relu_d0.1_sgd_momentum_b64_s2032: 893 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+09:19 grid_20-15-10_relu_d0.1_sgd_momentum_b64_s2045: 965 s, steps minimum 134, fixed 0, moving_average 368, patience 134
+09:35 grid_20-15-10_relu_d0.2_rmsprop_bfull_s2037: 958 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+09:52 grid_20-15-10_relu_d0.2_rmsprop_b64_s2030: 1047 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+10:07 grid_20-15-10_relu_d0.2_rmsprop_b64_s2044: 886 s, steps minimum 37, fixed 0, moving_average 49, patience 37
+10:24 grid_20-15-10_relu_d0.2_adam_bfull_s2034: 983 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+10:38 grid_20-15-10_relu_d0.2_adam_b64_s2027: 841 s, steps minimum 31, fixed 0, moving_average 49, patience 31
+10:56 grid_20-15-10_relu_d0.2_adam_b64_s2038: 1095 s, steps minimum 256, fixed 0, moving_average 214, patience 256
+11:08 grid_20-15-10_relu_d0.2_sgd_momentum_bfull_s2030: 730 s, steps minimum 235, fixed 0, moving_average 253, patience 235
+11:23 grid_20-15-10_relu_d0.2_sgd_momentum_bfull_s2041: 888 s, steps minimum 269, fixed 0, moving_average 223, patience 269
+11:38 grid_20-15-10_relu_d0.2_sgd_momentum_b64_s2035: 885 s, steps minimum 22, fixed 0, moving_average 835, patience 22
+11:50 grid_40-30-20_tanh_d0_rmsprop_bfull_s2027: 748 s, steps minimum 25, fixed 0, moving_average 55, patience 25
+12:03 grid_40-30-20_tanh_d0_rmsprop_bfull_s2036: 750 s, steps minimum 30, fixed 0, moving_average 53, patience 30
+==== 2026-11-13 12:03:08 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794564196.333098   15116 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794564200.892366   15116 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+12:21 grid_40-30-20_tanh_d0_rmsprop_b64_s2029: 1076 s, steps minimum 1, fixed 0, moving_average 1027, patience 1
+12:40 grid_40-30-20_tanh_d0_rmsprop_b64_s2044: 1146 s, steps minimum 1, fixed 0, moving_average 50, patience 1
+12:51 grid_40-30-20_tanh_d0_adam_bfull_s2041: 654 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+13:05 grid_40-30-20_tanh_d0_adam_b64_s2032: 880 s, steps minimum 1, fixed 0, moving_average 319, patience 1
+13:19 grid_40-30-20_tanh_d0_adam_b64_s2044: 841 s, steps minimum 4, fixed 0, moving_average 52, patience 4
+13:36 grid_40-30-20_tanh_d0_sgd_momentum_bfull_s2034: 996 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+13:53 grid_40-30-20_tanh_d0_sgd_momentum_b64_s2027: 1024 s, steps minimum 3, fixed 0, moving_average 51, patience 3
+14:07 grid_40-30-20_tanh_d0_sgd_momentum_b64_s2040: 860 s, steps minimum 3, fixed 0, moving_average 51, patience 3
+14:23 grid_40-30-20_tanh_d0.1_rmsprop_bfull_s2032: 933 s, steps minimum 263, fixed 0, moving_average 2082, patience 263
+14:37 grid_40-30-20_tanh_d0.1_rmsprop_bfull_s2044: 837 s, steps minimum 3, fixed 0, moving_average 1037, patience 3
+14:52 grid_40-30-20_tanh_d0.1_rmsprop_b64_s2036: 891 s, steps minimum 158, fixed 0, moving_average 54, patience 158
+15:04 grid_40-30-20_tanh_d0.1_adam_bfull_s2028: 744 s, steps minimum 18, fixed 0, moving_average 63, patience 18
+15:18 grid_40-30-20_tanh_d0.1_adam_bfull_s2036: 845 s, steps minimum 139, fixed 0, moving_average 1039, patience 139
+15:37 grid_40-30-20_tanh_d0.1_adam_b64_s2028: 1121 s, steps minimum 1, fixed 0, moving_average 1721, patience 1
+15:56 grid_40-30-20_tanh_d0.1_adam_b64_s2041: 1161 s, steps minimum 2, fixed 0, moving_average 1601, patience 2
+16:13 grid_40-30-20_tanh_d0.1_sgd_momentum_bfull_s2035: 1008 s, steps minimum 891, fixed 0, moving_average 863, patience 236
+16:28 grid_40-30-20_tanh_d0.1_sgd_momentum_b64_s2028: 910 s, steps minimum 39, fixed 0, moving_average 1522, patience 39
+16:41 grid_40-30-20_tanh_d0.1_sgd_momentum_b64_s2038: 771 s, steps minimum 160, fixed 0, moving_average 130, patience 160
+16:56 grid_40-30-20_tanh_d0.2_rmsprop_bfull_s2028: 905 s, steps minimum 4, fixed 0, moving_average 495, patience 4
+17:10 grid_40-30-20_tanh_d0.2_rmsprop_bfull_s2042: 832 s, steps minimum 42, fixed 0, moving_average 741, patience 42
+==== 2026-11-13 17:10:36 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794582645.085660   15468 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794582649.943062   15468 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+17:24 grid_40-30-20_tanh_d0.2_rmsprop_b64_s2036: 833 s, steps minimum 83, fixed 0, moving_average 51, patience 83
+17:41 grid_40-30-20_tanh_d0.2_rmsprop_b64_s2045: 994 s, steps minimum 28, fixed 0, moving_average 56, patience 28
+17:53 grid_40-30-20_tanh_d0.2_adam_bfull_s2037: 753 s, steps minimum 20, fixed 0, moving_average 919, patience 20
+18:13 grid_40-30-20_tanh_d0.2_adam_b64_s2028: 1177 s, steps minimum 1, fixed 0, moving_average 2463, patience 1
+18:26 grid_40-30-20_tanh_d0.2_adam_b64_s2040: 806 s, steps minimum 130, fixed 0, moving_average 161, patience 130
+18:42 grid_40-30-20_tanh_d0.2_sgd_momentum_bfull_s2031: 937 s, steps minimum 354, fixed 0, moving_average 2104, patience 354
+18:59 grid_40-30-20_tanh_d0.2_sgd_momentum_bfull_s2043: 1038 s, steps minimum 731, fixed 0, moving_average 735, patience 106
+19:14 grid_40-30-20_tanh_d0.2_sgd_momentum_b64_s2036: 898 s, steps minimum 497, fixed 0, moving_average 546, patience 497
+19:27 grid_40-30-20_relu_d0_rmsprop_bfull_s2027: 766 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+19:38 grid_40-30-20_relu_d0_rmsprop_bfull_s2039: 669 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+19:53 grid_40-30-20_relu_d0_rmsprop_b64_s2028: 867 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+20:09 grid_40-30-20_relu_d0_rmsprop_b64_s2043: 1016 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+20:22 grid_40-30-20_relu_d0_adam_bfull_s2040: 744 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+20:34 grid_40-30-20_relu_d0_adam_b64_s2035: 734 s, steps minimum 4, fixed 0, moving_average 49, patience 4
+20:49 grid_40-30-20_relu_d0_sgd_momentum_bfull_s2027: 910 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+21:07 grid_40-30-20_relu_d0_sgd_momentum_bfull_s2038: 1037 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+21:19 grid_40-30-20_relu_d0_sgd_momentum_b64_s2030: 775 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+21:35 grid_40-30-20_relu_d0_sgd_momentum_b64_s2042: 905 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+21:51 grid_40-30-20_relu_d0.1_rmsprop_bfull_s2032: 968 s, steps minimum 2, fixed 0, moving_average 49, patience 2
+22:07 grid_40-30-20_relu_d0.1_rmsprop_bfull_s2045: 968 s, steps minimum 12, fixed 0, moving_average 49, patience 12
+==== 2026-11-13 22:07:22 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794600450.018310   13836 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794600454.878742   13836 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+22:21 grid_40-30-20_relu_d0.1_rmsprop_b64_s2039: 853 s, steps minimum 7, fixed 0, moving_average 49, patience 7
+22:35 grid_40-30-20_relu_d0.1_adam_bfull_s2027: 857 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+22:49 grid_40-30-20_relu_d0.1_adam_bfull_s2036: 789 s, steps minimum 4, fixed 0, moving_average 49, patience 4
+23:05 grid_40-30-20_relu_d0.1_adam_b64_s2028: 999 s, steps minimum 5, fixed 0, moving_average 49, patience 5
+23:22 grid_40-30-20_relu_d0.1_adam_b64_s2041: 1032 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+23:38 grid_40-30-20_relu_d0.1_sgd_momentum_bfull_s2036: 901 s, steps minimum 5, fixed 0, moving_average 49, patience 5
+23:53 grid_40-30-20_relu_d0.1_sgd_momentum_b64_s2028: 946 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+00:10 grid_40-30-20_relu_d0.1_sgd_momentum_b64_s2043: 1026 s, steps minimum 1, fixed 0, moving_average 49, patience 1
+00:28 grid_40-30-20_relu_d0.2_rmsprop_bfull_s2037: 1058 s, steps minimum 3, fixed 0, moving_average 49, patience 3
+==== 2026-11-15 16:38:08 start long_reporting.bccnn.grid slot 1
+combinations        seeds         runs 
+         144           20         2880 
+lowest validation loss of bCCNN fit.R at step 
+                                            1 
+                                  fixed steps 
+                                            0 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794753516.272162    9252 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794753625.898383    9252 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+16:55 grid_40-30-20_relu_d0.2_rmsprop_bfull_s2040: 1039 s, steps minimum 14, fixed 0, moving_average 49, patience 14
+17:12 grid_40-30-20_relu_d0.2_rmsprop_b64_s2036: 1018 s, steps minimum 1, fixed 0, moving_average 50, patience 1
+17:27 grid_40-30-20_relu_d0.2_adam_bfull_s2030: 887 s, steps minimum 11, fixed 0, moving_average 49, patience 11
+17:41 grid_40-30-20_relu_d0.2_adam_bfull_s2040: 853 s, steps minimum 17, fixed 0, moving_average 49, patience 17
+17:58 grid_40-30-20_relu_d0.2_adam_b64_s2032: 1038 s, steps minimum 0, fixed 0, moving_average 49, patience 0
+18:16 grid_40-30-20_relu_d0.2_adam_b64_s2045: 1067 s, steps minimum 5, fixed 0, moving_average 49, patience 5
+18:30 grid_40-30-20_relu_d0.2_sgd_momentum_bfull_s2041: 842 s, steps minimum 508, fixed 0, moving_average 503, patience 508
+18:41 grid_40-30-20_relu_d0.2_sgd_momentum_b64_s2033: 654 s, steps minimum 55, fixed 0, moving_average 91, patience 55
+18:53 grid_40-30-20_relu_d0.2_sgd_momentum_b64_s2043: 721 s, steps minimum 1, fixed 0, moving_average 221, patience 1

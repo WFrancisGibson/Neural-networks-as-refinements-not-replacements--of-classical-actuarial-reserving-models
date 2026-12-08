@@ -1,0 +1,136 @@
+==== 2026-10-14 17:49:26 start si_calendar.nncl_numeric.search.paper slot 11
+==== paper: grid search
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791992972.454379   17004 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791992989.812545   17004 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\26196425\Work\MASTER~3\env\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+WARNING:tensorflow:5 out of the last 7 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x00000212D8443920> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 8 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x00000212D8443920> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+18:11 dropout=0, hidden=20, activation=tanh: score 108.331 (baseline 106.659), 1311 s
+18:34 dropout=0.1, hidden=20, activation=tanh: score 120.718 (baseline 106.659), 1366 s
+18:57 dropout=0.2, hidden=20, activation=tanh: score 122.175 (baseline 106.659), 1400 s
+19:22 dropout=0, hidden=20-15-10, activation=tanh: score 108.403 (baseline 106.659), 1488 s
+19:48 dropout=0.1, hidden=20-15-10, activation=tanh: score 106.112 (baseline 106.659), 1589 s
+20:16 dropout=0.2, hidden=20-15-10, activation=tanh: score 107.276 (baseline 106.659), 1657 s
+20:44 dropout=0, hidden=20-20-15, activation=tanh: score 109.147 (baseline 106.659), 1688 s
+21:13 dropout=0.1, hidden=20-20-15, activation=tanh: score 105.817 (baseline 106.659), 1762 s
+21:44 dropout=0.2, hidden=20-20-15, activation=tanh: score 106.591 (baseline 106.659), 1817 s
+22:14 dropout=0, hidden=20, activation=sigmoid: score 107.799 (baseline 106.659), 1801 s
+22:44 dropout=0.1, hidden=20, activation=sigmoid: score 116.232 (baseline 106.659), 1848 s
+23:16 dropout=0.2, hidden=20, activation=sigmoid: score 133.57 (baseline 106.659), 1897 s
+23:49 dropout=0, hidden=20-15-10, activation=sigmoid: score 108.69 (baseline 106.659), 2001 s
+00:25 dropout=0.1, hidden=20-15-10, activation=sigmoid: score 108.811 (baseline 106.659), 2107 s
+01:01 dropout=0.2, hidden=20-15-10, activation=sigmoid: score 111.929 (baseline 106.659), 2167 s
+01:37 dropout=0, hidden=20-20-15, activation=sigmoid: score 106.689 (baseline 106.659), 2190 s
+02:15 dropout=0.1, hidden=20-20-15, activation=sigmoid: score 107.471 (baseline 106.659), 2283 s
+02:54 dropout=0.2, hidden=20-20-15, activation=sigmoid: score 110.155 (baseline 106.659), 2352 s
+03:34 dropout=0, hidden=20, activation=relu: score 113.196 (baseline 106.659), 2350 s
+04:13 dropout=0.1, hidden=20, activation=relu: score 122.254 (baseline 106.659), 2379 s
+04:54 dropout=0.2, hidden=20, activation=relu: score 122.346 (baseline 106.659), 2418 s
+05:35 dropout=0, hidden=20-15-10, activation=relu: score 110.274 (baseline 106.659), 2472 s
+06:18 dropout=0.1, hidden=20-15-10, activation=relu: score 107.215 (baseline 106.659), 2577 s
+07:03 dropout=0.2, hidden=20-15-10, activation=relu: score 109.51 (baseline 106.659), 2692 s
+07:48 dropout=0, hidden=20-20-15, activation=relu: score 112.987 (baseline 106.659), 2718 s
+08:35 dropout=0.1, hidden=20-20-15, activation=relu: score 107.214 (baseline 106.659), 2823 s
+09:23 dropout=0.2, hidden=20-20-15, activation=relu: score 108.605 (baseline 106.659), 2886 s
+   dropout   hidden activation                                            label
+1      0.1 20-20-15       tanh    dropout=0.1, hidden=20-20-15, activation=tanh
+2      0.1 20-15-10       tanh    dropout=0.1, hidden=20-15-10, activation=tanh
+3      0.2 20-20-15       tanh    dropout=0.2, hidden=20-20-15, activation=tanh
+4        0 20-20-15    sigmoid   dropout=0, hidden=20-20-15, activation=sigmoid
+5      0.1 20-20-15       relu    dropout=0.1, hidden=20-20-15, activation=relu
+6      0.1 20-15-10       relu    dropout=0.1, hidden=20-15-10, activation=relu
+7      0.2 20-15-10       tanh    dropout=0.2, hidden=20-15-10, activation=tanh
+8      0.1 20-20-15    sigmoid dropout=0.1, hidden=20-20-15, activation=sigmoid
+9        0       20    sigmoid         dropout=0, hidden=20, activation=sigmoid
+10       0       20       tanh            dropout=0, hidden=20, activation=tanh
+11       0 20-15-10       tanh      dropout=0, hidden=20-15-10, activation=tanh
+12     0.2 20-20-15       relu    dropout=0.2, hidden=20-20-15, activation=relu
+13       0 20-15-10    sigmoid   dropout=0, hidden=20-15-10, activation=sigmoid
+14     0.1 20-15-10    sigmoid dropout=0.1, hidden=20-15-10, activation=sigmoid
+15       0 20-20-15       tanh      dropout=0, hidden=20-20-15, activation=tanh
+16     0.2 20-15-10       relu    dropout=0.2, hidden=20-15-10, activation=relu
+17     0.2 20-20-15    sigmoid dropout=0.2, hidden=20-20-15, activation=sigmoid
+18       0 20-15-10       relu      dropout=0, hidden=20-15-10, activation=relu
+19     0.2 20-15-10    sigmoid dropout=0.2, hidden=20-15-10, activation=sigmoid
+20       0 20-20-15       relu      dropout=0, hidden=20-20-15, activation=relu
+21       0       20       relu            dropout=0, hidden=20, activation=relu
+22     0.1       20    sigmoid       dropout=0.1, hidden=20, activation=sigmoid
+23     0.1       20       tanh          dropout=0.1, hidden=20, activation=tanh
+24     0.2       20       tanh          dropout=0.2, hidden=20, activation=tanh
+25     0.1       20       relu          dropout=0.1, hidden=20, activation=relu
+26     0.2       20       relu          dropout=0.2, hidden=20, activation=relu
+27     0.2       20    sigmoid       dropout=0.2, hidden=20, activation=sigmoid
+      score   score_sd n_seeds score_baseline ratio_to_baseline mean_steps_15
+1  105.8171  0.2137175       3        106.659         0.9921071           100
+2  106.1124  0.4561109       3        106.659         0.9948757           100
+3  106.5909  0.4244701       3        106.659         0.9993612           100
+4  106.6893  0.4836738       3        106.659         1.0002840           100
+5  107.2143  0.7965984       3        106.659         1.0052065           100
+6  107.2152  0.1356984       3        106.659         1.0052145           100
+7  107.2760  1.1297172       3        106.659         1.0057851           100
+8  107.4706  0.2409834       3        106.659         1.0076096           100
+9  107.7994  1.1472459       3        106.659         1.0106923           100
+10 108.3305  0.9532691       3        106.659         1.0156717           100
+11 108.4033  0.8660093       3        106.659         1.0163544           100
+12 108.6054  0.5434649       3        106.659         1.0182487           100
+13 108.6897  2.4822200       3        106.659         1.0190390           100
+14 108.8114  1.4333013       3        106.659         1.0201800           100
+15 109.1470  2.0901575       3        106.659         1.0233272           100
+16 109.5103  0.5285922       3        106.659         1.0267330           100
+17 110.1553  0.4279355       3        106.659         1.0327799           100
+18 110.2741  2.9055759       3        106.659         1.0338942           100
+19 111.9291  1.3314623       3        106.659         1.0494105           100
+20 112.9869  7.6935427       3        106.659         1.0593284           100
+21 113.1962  1.8686041       3        106.659         1.0612903           100
+22 116.2320  1.7827598       3        106.659         1.0897537           100
+23 120.7175 21.8592533       3        106.659         1.1318080           100
+24 122.1754 20.7607468       3        106.659         1.1454769           100
+25 122.2535 13.8086300       3        106.659         1.1462094           100
+26 122.3458 12.4120924       3        106.659         1.1470745           100
+27 133.5697  5.5776922       3        106.659         1.2523062           100
+   mean_steps_18
+1            100
+2            100
+3            100
+4            100
+5            100
+6            100
+7            100
+8            100
+9            100
+10           100
+11           100
+12           100
+13           100
+14           100
+15           100
+16           100
+17           100
+18           100
+19           100
+20           100
+21           100
+22           100
+23           100
+24           100
+25           100
+26           100
+27           100
+paper chosen: dropout=0.1, hidden=20-20-15, activation=tanh
+               model reserves true_reserves        bias    bias_pct   units
+1          seed 2026 174871.8      224063.2  -49191.350 -21.9542314 1000000
+2          seed 2027 158262.8      224063.2  -65800.373 -29.3668831 1000000
+3          seed 2028 172136.8      224063.2  -51926.422 -23.1749018 1000000
+4          seed 2029 171607.9      224063.2  -52455.255 -23.4109213 1000000
+5          seed 2030 142008.0      224063.2  -82055.163 -36.6214394 1000000
+6          seed 2031 186929.8      224063.2  -37133.421 -16.5727454 1000000
+7          seed 2032 162235.2      224063.2  -61827.991 -27.5939983 1000000
+8          seed 2033  92230.5      224063.2 -131832.685 -58.8372815 1000000
+9          seed 2034 179528.2      224063.2  -44534.993 -19.8760871 1000000
+10         seed 2035 121453.1      224063.2 -102610.067 -45.7951484 1000000
+11 nagging predictor 153691.7      224063.2  -70371.519 -31.4069981 1000000
+12 Mack chain ladder 222254.2      224063.2   -1809.018  -0.8073695 1000000
