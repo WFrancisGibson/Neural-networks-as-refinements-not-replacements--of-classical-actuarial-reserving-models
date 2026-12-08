@@ -277,11 +277,11 @@ In the order below, with `DATASET` set (default `baseline`):
 | 14 | `analysis/04_DFNN/DFNN cells.R`, once with no profile and once with `R_CONFIG_ACTIVE=numeric_coding`, one after the other, before any DFNN fit | the simulated claims | `data/interim/<dataset>/dfnn_*`, `data/processed/<dataset>/dfnn_homogeneous.rds`, `dfnn_zero_claim_features.rds` |
 | 15 | `analysis/04_DFNN/DFNN fit.R`, per coding; the argument `main`, `random_initialisation` or `cl_initialisation` fits one part (no argument: all three) | the DFNN cells | `dfnn_<coding>_fit_<run>.rds` |
 | 16 | `analysis/04_DFNN/DFNN analysis.R`, per coding | the cells and the fits | Tables 10.6 to 10.16, C.1 to C.76 |
-| 17 | `analysis/04_DFNN/DFNN learning cells.R` (`baseline`, as in Draft 7) | the DFNN cells | Figure 4.1 |
+| 17 | `analysis/04_DFNN/DFNN learning cells.R` (`baseline`) | the DFNN cells | Figure 4.1 |
 | 18 | `analysis/05_computational-costs/computational costs.R` (at any moment, also while fits run) | every run file | Tables 12.4, 12.5, D.10, D.17, D.24, the run times of Appendix C |
- 
+# AI usage 
+I used Claude, an AI assistant developed by Anthropic, as a aid throughout this thesis. The research design, modelling decisions, and conclusions are my own. Claude supported the work in four ways. (1) Literature review: it helped me obtain and critique papers on neural-network claims reserving. (2) Methodology and derivations: it helped me work through the theory behind the DFNN, the ccODP and Mack chain ladder, and the bCCNN and its extensions.(3) Code: it helped me plan,  and debug the R (keras3/TensorFlow) code in my research projects. These cover the claim simulation, ccODP GLM, DFNN, bCCNN, and bootstrap, plus the Python/PyTorch work and the scripts for producing figures and tables. I reviewed and ran all code myself, and the results reported come from my own runs. (4) Writing: it reviewed drafts for clarity, grammar, UK English, tense consistency, and it helped format references in the Stellenbosch University Harvard style. I checked every suggestion against the original sources before using it.
 # References
- 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y) · [Z](#z)
  
 ## A
